@@ -39,7 +39,7 @@
     const view = new DataView(state.buffer,state.byteOffset,state.byteLength);
     const stat = i => view.getInt32(i * 8,true);
     const pick = stat(29)>0, over = stat(3)<=0 || stat(30)>0;
-    if (stat(0)>0 && !playing) playing=true;
+    if (stat(0)>0 && !playing) {playing=true;display()}
     if (pending!==pick || over!==ending) {
       pending=pick; ending=over; paused=false; display();
     }
@@ -92,10 +92,21 @@
     b.addEventListener('click',e=>{if(e.detail===0 && ready){focus();tap(code)}});
     b.disabled=true;
   }
-  canvas.addEventListener('pointerdown',()=>{
-    if(!ready)return;
+  canvas.addEventListener('pointerdown',e=>{
+    if(!ready || failed || e.button!==0)return;
     focus();
-    if(tide&&!playing)tap('Enter');
+    if(!tide)return;
+    sync();
+    // HUD は 1920 × 1080 の論理座標。強化や再開は絵の上でも選べる。
+    const rect=canvas.getBoundingClientRect();
+    const x=(e.clientX-rect.left)*1920/rect.width;
+    const y=(e.clientY-rect.top)*1080/rect.height;
+    if(!playing)tap('Enter');
+    else if(ending && x>=1152 && x<1482 && y>=857 && y<938)tap('KeyR');
+    else if(paused && x>=794 && x<1126 && y>=584 && y<665)tap('KeyP');
+    else if(pending && y>=329 && y<779){
+      for(let i=0;i<3;i++)if(x>=278+i*460 && x<722+i*460)tap('Digit'+(i+1));
+    }
   });
   $('pad').addEventListener('contextmenu',e=>e.preventDefault());
   function clear() {

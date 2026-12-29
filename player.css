@@ -104,3 +104,21 @@ dialog form{text-align:center}
 .app:fullscreen #pad{display:none}
 @media(pointer:coarse){.app:fullscreen #pad{position:absolute;display:flex;bottom:10px;left:12px;right:12px;width:auto;margin:auto;opacity:.8}}
 @media(prefers-reduced-motion:reduce){.mark{animation:none}}
+
+#touch-help{display:none}
+@media(max-width:540px) and (orientation:portrait){
+ #touch-help{display:block;width:min(90%,360px);margin-top:8px;padding-top:20px;border-top:1px solid #92adcf40;font-size:14px;line-height:1.8;color:var(--soft)}
+ #touch-help strong{color:var(--accent);font-size:15px}
+ #touch-help p{margin:5px 0 8px}
+ #touch-help small{font-size:13px}
+ .app:fullscreen #touch-help{display:none}
+ footer{padding-top:26px}
+ footer small{display:none}
+ footer a{padding:10px}
+ .app main{padding-top:clamp(14px,4svh,40px)}
+ #loading #progress{height:7px}
+}
+body[data-game=tide] #keys button[data-key=Space]{background:var(--sun);color:var(--ink)}
+#keys button[data-key=Space] kbd{color:inherit}
+body[data-game=tide] #keys button[data-key^=Digit]{border-color:var(--accent)}
+body[data-game=tide] #keys button[data-key=Digit3]{border-color:var(--sun)}
