@@ -1,0 +1,93 @@
+{
+  "schema": "boxel.motion-sprites/v1",
+  "assembly_revision": "55e8e5146549fdba7aa2701909ef9a247ecdb81c72dac409cc1b60e2a044988a",
+  "glb_sha256": "87ea6356a07566cd131bbf745dfde4402c045b3bb3dde5a5a27aefe9e1da7c76",
+  "bake_id": "a2000601f68e8cb1bff0879e9ed68a10719cd544182613e61aa688e8eed3ac33",
+  "clip": "Breakwater",
+  "duration_seconds": 1.2,
+  "frames_per_view": 36,
+  "cell_meters": 0.05,
+  "camera": {
+    "width": 224,
+    "height": 168,
+    "pivot_px": [
+      112,
+      111
+    ],
+    "anchor_cells": [
+      64.5,
+      64.5,
+      4
+    ],
+    "pixels_per_cell": 2.45,
+    "azimuth_degrees": 0,
+    "elevation_degrees": 27,
+    "views": 8,
+    "fps": 30,
+    "samples_per_axis": 3,
+    "look": "cel",
+    "outline": true,
+    "outline_color": "#101b36",
+    "outline_px": 1.34
+  },
+  "columns": 6,
+  "rows": 6,
+  "atlases": [
+    {
+      "file": "view-00.png",
+      "png_sha256": "ae3d425641b6f23497feee64a4a3ede232023ae462ee70972297000480f0ef22",
+      "azimuth_degrees": 0,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-01.png",
+      "png_sha256": "c5d3d8b576169602e9b8b91295ff046067c604259079fe9c7d1d6800fa01bf74",
+      "azimuth_degrees": 45,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-02.png",
+      "png_sha256": "f9faab1a38a70dae7c0ff291c6ed54072b68639c7b28619a0d98ff429be4c88e",
+      "azimuth_degrees": 90,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-03.png",
+      "png_sha256": "2b70b64b9f4bad0f2c829800c728bc9e32a76de65c46e8487d7add91d5b61729",
+      "azimuth_degrees": 135,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-04.png",
+      "png_sha256": "c1a7a0cc67d2288808ee3dcf0c9fa843089699604bab3c3dc09c61de74d6efa6",
+      "azimuth_degrees": 180,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-05.png",
+      "png_sha256": "f0f7bb20f2030718cbafae6df12f0870b91fead85b01087653ec414d1b441352",
+      "azimuth_degrees": 225,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-06.png",
+      "png_sha256": "4b50fc0e7352db09e1865bdc1db51486c3da3318c33b0a53ba1714b60950ac6a",
+      "azimuth_degrees": 270,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-07.png",
+      "png_sha256": "5f1cdd06c34a16487eebd758f0b56b36bdf48ca22f9952302f0344efd28fe2bd",
+      "azimuth_degrees": 315,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    }
+  ]
+}

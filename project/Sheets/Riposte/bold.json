@@ -1,0 +1,93 @@
+{
+  "schema": "boxel.motion-sprites/v1",
+  "assembly_revision": "55e8e5146549fdba7aa2701909ef9a247ecdb81c72dac409cc1b60e2a044988a",
+  "glb_sha256": "a75b354846fd52b3cd0c5e5ec80fd412aa9b1dda6af54d406f89b2267b69b41c",
+  "bake_id": "52d07730971740810a218d52ae3cee6d69bbbfbef7546ef74b6c0947af65070f",
+  "clip": "Riposte",
+  "duration_seconds": 0.9,
+  "frames_per_view": 27,
+  "cell_meters": 0.05,
+  "camera": {
+    "width": 224,
+    "height": 168,
+    "pivot_px": [
+      112,
+      111
+    ],
+    "anchor_cells": [
+      64.5,
+      64.5,
+      4
+    ],
+    "pixels_per_cell": 2.45,
+    "azimuth_degrees": 0,
+    "elevation_degrees": 27,
+    "views": 8,
+    "fps": 30,
+    "samples_per_axis": 3,
+    "look": "cel",
+    "outline": true,
+    "outline_color": "#101b36",
+    "outline_px": 1.34
+  },
+  "columns": 5,
+  "rows": 6,
+  "atlases": [
+    {
+      "file": "view-00.png",
+      "png_sha256": "7b0eba850debe2d85a49265d69f1e08181500fa441594f821baac6914cd8e8f2",
+      "azimuth_degrees": 0,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-01.png",
+      "png_sha256": "c824b0221c7ba57972c5c624feabdb3391e6597bddb1d6ff84925041e9a2acbd",
+      "azimuth_degrees": 45,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-02.png",
+      "png_sha256": "f40aeaffe2f312bf9016916b2840e2702922d64f809a361a6e41a4474c7d07c9",
+      "azimuth_degrees": 90,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-03.png",
+      "png_sha256": "fe6e86338039d13a7a568f0f06e9e46dfbfcd5bbc2ea49ac6f98f6b62fdbdf8a",
+      "azimuth_degrees": 135,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-04.png",
+      "png_sha256": "acbbf765c1b60490f6db013299a628ba04491879fd988f82bba87443842d0690",
+      "azimuth_degrees": 180,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-05.png",
+      "png_sha256": "e798b43b2c812ced18369f234f582ab9f29af001e69e7e47677a8182b4bec985",
+      "azimuth_degrees": 225,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-06.png",
+      "png_sha256": "87daeeda83f2c100a4d137c1ba166ef227db0b92a5bdfc46183e64ea03047ffb",
+      "azimuth_degrees": 270,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-07.png",
+      "png_sha256": "94f20ce01e035cae1b51ba61afffe2115539929a5a68713496264c079307744d",
+      "azimuth_degrees": 315,
+      "distinct_rgba": 27,
+      "longest_identical_run": 1
+    }
+  ]
+}

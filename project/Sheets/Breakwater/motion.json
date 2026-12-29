@@ -1,0 +1,91 @@
+{
+  "schema": "boxel.motion-sprites/v1",
+  "assembly_revision": "55e8e5146549fdba7aa2701909ef9a247ecdb81c72dac409cc1b60e2a044988a",
+  "glb_sha256": "87ea6356a07566cd131bbf745dfde4402c045b3bb3dde5a5a27aefe9e1da7c76",
+  "bake_id": "605260becc9c5eef28566620364e3581e97fb6767c05ac9cb8384333e53eb1fd",
+  "clip": "Breakwater",
+  "duration_seconds": 1.2,
+  "frames_per_view": 36,
+  "cell_meters": 0.05,
+  "camera": {
+    "width": 224,
+    "height": 168,
+    "pivot_px": [
+      112,
+      111
+    ],
+    "anchor_cells": [
+      64.5,
+      64.5,
+      4
+    ],
+    "pixels_per_cell": 2.45,
+    "azimuth_degrees": 0,
+    "elevation_degrees": 27,
+    "views": 8,
+    "fps": 30,
+    "samples_per_axis": 3,
+    "look": "cel",
+    "outline": true
+  },
+  "columns": 6,
+  "rows": 6,
+  "atlases": [
+    {
+      "file": "view-00.png",
+      "png_sha256": "7911be637e8c3974c6fe1cc9aa409c360c17a1ced07cf221166267c2c33b344f",
+      "azimuth_degrees": 0,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-01.png",
+      "png_sha256": "0ac1e411d5f78ee74747455bb76a43c21f3f7b2043c3902809ef86e21fe6826f",
+      "azimuth_degrees": 45,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-02.png",
+      "png_sha256": "f03df648d59aa7ea2cbef5032057edee24e4dc3c4120359e98f2e9feef1eb8ab",
+      "azimuth_degrees": 90,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-03.png",
+      "png_sha256": "a56f9ae0a1f1f7df2e5d9edd9391fdfa47ff35a2c2a3a9f76670c46ced5745b4",
+      "azimuth_degrees": 135,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-04.png",
+      "png_sha256": "361321479f2cd581539dd640e453d182760bed7a7fbfeafb58f63272bfc8f801",
+      "azimuth_degrees": 180,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-05.png",
+      "png_sha256": "04cc8b2e999b5496e8c9960e9d4721d2ea20165be3dd6693e9798b1895004537",
+      "azimuth_degrees": 225,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-06.png",
+      "png_sha256": "0be486f89375cad4853def92ed372bc842a68d5129ce0aadaeb15b9bffc881c6",
+      "azimuth_degrees": 270,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    },
+    {
+      "file": "view-07.png",
+      "png_sha256": "891a16710ded1bde714a21f2e6f8d04e2517a0d06dfd1e853a8cf21de0499ab4",
+      "azimuth_degrees": 315,
+      "distinct_rgba": 36,
+      "longest_identical_run": 1
+    }
+  ]
+}
