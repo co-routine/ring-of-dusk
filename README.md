@@ -1,6 +1,6 @@
 # 宵の環 | Ring of Dusk
 
-[ブラウザで遊ぶ](https://co-routine.com/ring-of-dusk/) · [Godot プロジェクト](project/) · [ブラウザ版のファイル](https://github.com/co-routine/ring-of-dusk/tree/gh-pages)
+[ブラウザで遊ぶ](https://biwakonbu.github.io/boxel-games/ring-of-dusk/) · [Godot プロジェクト](project/) · [ブラウザ版のファイル](https://github.com/co-routine/ring-of-dusk/tree/gh-pages)
 
 日が沈む塔の上で、騎士と空飛ぶ番人が対峙します。盾を構える向きと、たった一度の反撃を決めるタイミングが鍵です。
 
@@ -51,4 +51,4 @@ godot --headless --path project --script res://test_duel.gd
 
 > [Ring of Dusk](https://github.com/co-routine/ring-of-dusk) © 2026 Ring of Dusk contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Web 版に同梱する Godot と第三者のライブラリには[個別のライセンス](https://co-routine.com/ring-of-dusk/credits.html)が適用されます。
+Web 版に同梱する Godot と第三者のライブラリには[個別のライセンス](https://biwakonbu.github.io/boxel-games/ring-of-dusk/credits.html)が適用されます。
